@@ -1,0 +1,61 @@
+{
+  "tripName": "Singapore",
+  "dates": {
+    "start": "",
+    "end": ""
+  },
+  "friends": [
+    "Santosh",
+    "Indresh",
+    "Manish"
+  ],
+  "expenses": [
+    {
+      "desc": "dinner",
+      "amount": 5000,
+      "currency": "INR",
+      "date": "2025-10-29",
+      "paidBy": "Santosh",
+      "sharedAmounts": {
+        "Santosh": 1666.6666666666667,
+        "Indresh": 1666.6666666666667,
+        "Manish": 1666.6666666666667
+      }
+    },
+    {
+      "desc": "ticket",
+      "amount": 50,
+      "currency": "USD",
+      "date": "2025-10-29",
+      "paidBy": "Indresh",
+      "sharedAmounts": {
+        "Santosh": 16.666666666666668,
+        "Indresh": 16.666666666666668,
+        "Manish": 16.666666666666668
+      }
+    },
+    {
+      "desc": "misc",
+      "amount": 25000,
+      "currency": "INR",
+      "date": "2025-10-29",
+      "paidBy": "Manish",
+      "sharedAmounts": {
+        "Santosh": 8333.333333333334,
+        "Indresh": 8333.333333333334,
+        "Manish": 8333.333333333334
+      }
+    },
+    {
+      "desc": "transfer payment",
+      "amount": 10000,
+      "currency": "NRS",
+      "date": "2025-10-29",
+      "paidBy": "Santosh",
+      "sharedAmounts": {
+        "Indresh": 10000
+      }
+    }
+  ],
+  "exportDate": "2025-10-29T06:08:32.778Z"
+}

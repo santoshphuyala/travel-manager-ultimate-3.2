@@ -1,0 +1,29 @@
+# 💰 Expense Splitter Pro v3.2 - Ultimate Edition
+
+A comprehensive Progressive Web App for managing shared expenses during trips with friends.
+
+## 🌟 Features
+
+### Core Functionality
+- 🔒 **PIN Protection** - Secure 4-digit PIN
+- ✈️ **Multiple Trips** - Unlimited trips with dates
+- 👥 **Global Friends List** - Manage friends across all trips
+- 💸 **Smart Expense Tracking** - Equal or custom splits
+- 🗺️ **Trip Itinerary** - Plan hotels, transport, activities
+- 💱 **Multi-Currency** - Full currency conversion support
+- 📊 **Advanced Reports** - Expense & Settlement reports
+- 📱 **PWA** - Install as mobile/desktop app
+
+### Export/Import
+- **Every Tab** has Export/Import buttons
+- **Formats**: JSON, Excel, PDF, CSV
+- **Reports**: Choose currency before generating
+- **Full Backup**: Complete data export/restore
+
+### Reports
+- 💸 **Expense Report** - Detailed with conversion rates
+- 🤝 **Settlement Summary** - Simplified who-owes-whom
+- 📊 **Visual Tables** - Modern, color-coded
+- 💱 **Conversion Rates** - Shown in all reports
+
+## 📁 File Structure

@@ -1,0 +1,95 @@
+{
+  "version": "3.2",
+  "exportDate": "2025-10-29T06:08:55.681Z",
+  "data": {
+    "friends": [
+      {
+        "id": "17617177359375waokmevp",
+        "name": "Ram"
+      },
+      {
+        "id": "1761717741399eugcmzxwh",
+        "name": "Santosh"
+      },
+      {
+        "id": "1761717746296vcbcm4a6t",
+        "name": "Indresh"
+      },
+      {
+        "id": "1761717750280aa4f7ucgq",
+        "name": "Manish"
+      }
+    ],
+    "trips": [
+      {
+        "id": "1761717774131jmhxbw3mg",
+        "name": "Singapore",
+        "start": "",
+        "end": "",
+        "friendIds": [
+          "1761717741399eugcmzxwh",
+          "1761717746296vcbcm4a6t",
+          "1761717750280aa4f7ucgq"
+        ],
+        "expenses": [
+          {
+            "desc": "dinner",
+            "amount": 5000,
+            "currency": "INR",
+            "date": "2025-10-29",
+            "paidBy": "Santosh",
+            "sharedAmounts": {
+              "Santosh": 1666.6666666666667,
+              "Indresh": 1666.6666666666667,
+              "Manish": 1666.6666666666667
+            }
+          },
+          {
+            "desc": "ticket",
+            "amount": 50,
+            "currency": "USD",
+            "date": "2025-10-29",
+            "paidBy": "Indresh",
+            "sharedAmounts": {
+              "Santosh": 16.666666666666668,
+              "Indresh": 16.666666666666668,
+              "Manish": 16.666666666666668
+            }
+          },
+          {
+            "desc": "misc",
+            "amount": 25000,
+            "currency": "INR",
+            "date": "2025-10-29",
+            "paidBy": "Manish",
+            "sharedAmounts": {
+              "Santosh": 8333.333333333334,
+              "Indresh": 8333.333333333334,
+              "Manish": 8333.333333333334
+            }
+          },
+          {
+            "desc": "transfer payment",
+            "amount": 10000,
+            "currency": "NRS",
+            "date": "2025-10-29",
+            "paidBy": "Santosh",
+            "sharedAmounts": {
+              "Indresh": 10000
+            }
+          }
+        ],
+        "itinerary": []
+      }
+    ],
+    "currencies": {
+      "NRS": 1,
+      "USD": 133,
+      "EUR": 147,
+      "INR": 1.6,
+      "GBP": 168
+    },
+    "defaultCurrency": "USD",
+    "currentTripId": "1761717774131jmhxbw3mg"
+  }
+}
